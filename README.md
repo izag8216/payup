@@ -1,4 +1,4 @@
-[![header](https://capsule-render.vercel.app/api?type=wave&color=1B5E20&height=220&section=header&text=payup&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=Simple%20offline%20invoice%20generator%20CLI&descAlignY=62&descSize=18&descColor=FFFFFFCC)](https://github.com/izag8216/payup)
+[![header](https://capsule-render.vercel.app/api?type=soft&color=B71C1C&height=220&section=header&text=payup&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=Simple%20offline%20invoice%20generator%20CLI&descAlignY=62&descSize=18&descColor=FFFFFFCC)](https://github.com/izag8216/payup)
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![License](https://img.shields.io/badge/License-MIT-2E8B57?style=for-the-badge)](LICENSE)

@@ -1,4 +1,4 @@
-[![header](https://capsule-render.vercel.app/api?type=wave&color=1B5E20&height=220&section=header&text=payup&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E8%AB%8B%E6%B1%82%E6%9B%B8%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC&descAlignY=62&descSize=18&descColor=FFFFFFCC)](https://github.com/izag8216/payup)
+[![header](https://capsule-render.vercel.app/api?type=soft&color=B71C1C&height=220&section=header&text=payup&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E8%AB%8B%E6%B1%82%E6%9B%B8%E3%82%B8%E3%82%A7%E3%83%8D%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC&descAlignY=62&descSize=18&descColor=FFFFFFCC)](https://github.com/izag8216/payup)
 
 [English](README.md) | Japanese
 
