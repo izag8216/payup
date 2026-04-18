@@ -1,0 +1,36 @@
+{
+  "invoice_number": "INV-0001",
+  "date": "2026-04-18",
+  "client": {
+    "name": "Client Corp",
+    "line1": "123 Business Ave",
+    "city": "San Francisco",
+    "state": "CA",
+    "zip_code": "94102",
+    "country": "USA",
+    "email": "billing@clientcorp.com"
+  },
+  "items": [
+    {
+      "description": "Web application development",
+      "quantity": 40,
+      "unit_price": 150
+    },
+    {
+      "description": "API integration",
+      "quantity": 10,
+      "unit_price": 175
+    },
+    {
+      "description": "Project management",
+      "quantity": 5,
+      "unit_price": 100
+    }
+  ],
+  "currency": "USD",
+  "currency_symbol": "$",
+  "tax_rate": 0.0,
+  "notes": "Payment via bank transfer within 30 days.",
+  "payment_terms": "Net 30",
+  "po_number": "PO-2026-0418"
+}

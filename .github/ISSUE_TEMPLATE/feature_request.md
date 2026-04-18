@@ -1,0 +1,22 @@
+---
+name: Feature request
+about: Suggest a feature for payup
+title: "[FEATURE] "
+labels: enhancement
+---
+
+## Problem
+
+What problem does this feature solve?
+
+## Proposed Solution
+
+Describe your proposed solution.
+
+## Alternatives Considered
+
+Any alternative approaches you've thought about.
+
+## Additional Context
+
+Any other context, examples, or screenshots.
